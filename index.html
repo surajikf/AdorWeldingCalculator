@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADOR Welding Cost Calculator - Professional Analysis Tool</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo">
+                    <i class="fas fa-fire"></i>
+                    <span>ADOR</span>
+                </div>
+                <div class="logo-subtitle">Welding Solutions</div>
+            </div>
+            <nav class="main-nav">
+                <div class="nav-item active">
+                    <i class="fas fa-calculator"></i>
+                    <span>Cost Calculator</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">Welding Cost</span>
+                    <span class="title-sub">Calculator</span>
+                </h1>
+                <p class="hero-description">
+                    Professional analysis tool for accurate welding cost estimation. 
+                    Optimize your welding projects with precise calculations.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Process Steps</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Welding Methods</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="welding-animation">
+                    <div class="weld-spark"></div>
+                    <div class="weld-line"></div>
+                    <div class="weld-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-steps">
+            <div class="progress-step active" data-step="1">
+                <div class="step-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <span class="step-text">Process</span>
+            </div>
+            <div class="progress-step" data-step="2">
+                <div class="step-icon">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <span class="step-text">Material</span>
+            </div>
+            <div class="progress-step" data-step="3">
+                <div class="step-icon">
+                    <i class="fas fa-ruler-combined"></i>
+                </div>
+                <span class="step-text">Dimensions</span>
+            </div>
+            <div class="progress-step" data-step="4">
+                <div class="step-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <span class="step-text">Parameters</span>
+            </div>
+            <div class="progress-step" data-step="5">
+                <div class="step-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <span class="step-text">Costs</span>
+            </div>
+            <div class="progress-step" data-step="6">
+                <div class="step-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <span class="step-text">Results</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Step 1: Process Selection -->
+        <section class="content-section active" id="step-1">
+            <div class="section-header">
+                <h2><i class="fas fa-cogs"></i> Welding Process Selection</h2>
+                <p>Choose the optimal welding process for your application</p>
+            </div>
+            
+            <div class="process-grid">
+                <div class="process-card" data-process="GMAW">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>GMAW</h3>
+                        <p class="card-subtitle">Gas Metal Arc Welding</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="process-stats">
+                            <div class="stat">
+                                <span class="stat-label">Efficiency</span>
+                                <span class="stat-value">85%</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Speed</span>
+                                <span class="stat-value">High</span>
+                            </div>
+                        </div>
+                        <p class="card-description">
+                            High efficiency process with excellent penetration and deposition rates.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-card" data-process="SMAW">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <h3>SMAW</h3>
+                        <p class="card-subtitle">Shielded Metal Arc Welding</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="process-stats">
+                            <div class="stat">
+                                <span class="stat-label">Efficiency</span>
+                                <span class="stat-value">75%</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Versatility</span>
+                                <span class="stat-value">High</span>
+                            </div>
+                        </div>
+                        <p class="card-description">
+                            Versatile process suitable for various materials and positions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-card" data-process="SAW">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>SAW</h3>
+                        <p class="card-subtitle">Submerged Arc Welding</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="process-stats">
+                            <div class="stat">
+                                <span class="stat-label">Efficiency</span>
+                                <span class="stat-value">90%</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Deposition</span>
+                                <span class="stat-value">Very High</span>
+                            </div>
+                        </div>
+                        <p class="card-description">
+                            High deposition rate process ideal for thick materials.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-card" data-process="TIG">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <h3>TIG</h3>
+                        <p class="card-subtitle">Tungsten Inert Gas Welding</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="process-stats">
+                            <div class="stat">
+                                <span class="stat-label">Quality</span>
+                                <span class="stat-value">Excellent</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Control</span>
+                                <span class="stat-value">Precise</span>
+                            </div>
+                        </div>
+                        <p class="card-description">
+                            High quality welds with precise control and clean appearance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Material Selection -->
+        <section class="content-section" id="step-2">
+            <div class="section-header">
+                <h2><i class="fas fa-cube"></i> Material Selection</h2>
+                <p>Select the appropriate material for your welding project</p>
+            </div>
+            
+            <div class="material-grid">
+                <div class="material-card" data-material="carbon-steel">
+                    <div class="material-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="material-info">
+                        <h3>Carbon Steel</h3>
+                        <p>Most common structural material</p>
+                        <div class="material-properties">
+                            <div class="property">
+                                <span class="property-label">Density:</span>
+                                <span class="property-value">7850 kg/m³</span>
+                            </div>
+                            <div class="property">
+                                <span class="property-label">Cost:</span>
+                                <span class="property-value">$2.50/kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card" data-material="stainless-steel">
+                    <div class="material-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="material-info">
+                        <h3>Stainless Steel</h3>
+                        <p>Corrosion resistant material</p>
+                        <div class="material-properties">
+                            <div class="property">
+                                <span class="property-label">Density:</span>
+                                <span class="property-value">8000 kg/m³</span>
+                            </div>
+                            <div class="property">
+                                <span class="property-label">Cost:</span>
+                                <span class="property-value">$8.00/kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card" data-material="nickel-alloy">
+                    <div class="material-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="material-info">
+                        <h3>Nickel Alloy</h3>
+                        <p>High temperature resistance</p>
+                        <div class="material-properties">
+                            <div class="property">
+                                <span class="property-label">Density:</span>
+                                <span class="property-value">8900 kg/m³</span>
+                            </div>
+                            <div class="property">
+                                <span class="property-label">Cost:</span>
+                                <span class="property-value">$25.00/kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card" data-material="aluminium-alloy">
+                    <div class="material-icon">
+                        <i class="fas fa-feather"></i>
+                    </div>
+                    <div class="material-info">
+                        <h3>Aluminium Alloy</h3>
+                        <p>Lightweight with good conductivity</p>
+                        <div class="material-properties">
+                            <div class="property">
+                                <span class="property-label">Density:</span>
+                                <span class="property-value">2700 kg/m³</span>
+                            </div>
+                            <div class="property">
+                                <span class="property-label">Cost:</span>
+                                <span class="property-value">$4.50/kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3: Dimensions -->
+        <section class="content-section" id="step-3">
+            <div class="section-header">
+                <h2><i class="fas fa-ruler-combined"></i> Welding Dimensions</h2>
+                <p>Define the geometric parameters of your weld</p>
+            </div>
+            
+            <div class="dimensions-container">
+                <div class="weld-diagram">
+                    <svg width="300" height="200" viewBox="0 0 300 200">
+                        <defs>
+                            <linearGradient id="weldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ff8c42;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Base plates -->
+                        <rect x="50" y="80" width="200" height="20" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+                        <rect x="50" y="100" width="200" height="20" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+                        <!-- Weld area -->
+                        <polygon points="150,60 160,80 140,80" fill="url(#weldGradient)" stroke="#e67e22" stroke-width="2"/>
+                        <polygon points="150,140 160,120 140,120" fill="url(#weldGradient)" stroke="#e67e22" stroke-width="2"/>
+                        <!-- Labels -->
+                        <text x="30" y="95" fill="#ecf0f1" font-size="12">t</text>
+                        <text x="155" y="75" fill="#ecf0f1" font-size="12">h1</text>
+                        <text x="155" y="125" fill="#ecf0f1" font-size="12">h2</text>
+                        <text x="155" y="105" fill="#ecf0f1" font-size="12">b</text>
+                    </svg>
+                </div>
+                
+                <div class="dimensions-form">
+                    <div class="form-group">
+                        <label for="plateThickness">
+                            <i class="fas fa-arrows-alt-v"></i>
+                            Plate Thickness (mm)
+                        </label>
+                        <input type="number" id="plateThickness" class="form-input" min="0" step="0.1" placeholder="Enter thickness">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="gapWidth">
+                            <i class="fas fa-arrows-alt-h"></i>
+                            Gap Width (mm)
+                        </label>
+                        <input type="number" id="gapWidth" class="form-input" min="0" step="0.1" placeholder="Enter gap width">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reinforcementTop">
+                            <i class="fas fa-arrow-up"></i>
+                            Top Reinforcement (mm)
+                        </label>
+                        <input type="number" id="reinforcementTop" class="form-input" min="0" step="0.1" placeholder="Enter top reinforcement">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reinforcementBottom">
+                            <i class="fas fa-arrow-down"></i>
+                            Bottom Reinforcement (mm)
+                        </label>
+                        <input type="number" id="reinforcementBottom" class="form-input" min="0" step="0.1" placeholder="Enter bottom reinforcement">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="jointType">
+                            <i class="fas fa-link"></i>
+                            Joint Type
+                        </label>
+                        <select id="jointType" class="form-select">
+                            <option value="square-butt">Square Butt</option>
+                            <option value="y-groove">Y Groove</option>
+                            <option value="double-bevel-butt">Double Bevel Butt</option>
+                            <option value="single-bevel-butt">Single Bevel Butt</option>
+                            <option value="v-groove">V Groove</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 4: Welding Parameters -->
+        <section class="content-section" id="step-4">
+            <div class="section-header">
+                <h2><i class="fas fa-bolt"></i> Welding Parameters</h2>
+                <p>Configure the electrical and operational parameters</p>
+            </div>
+            
+            <div class="parameters-grid">
+                <div class="parameter-card">
+                    <div class="parameter-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="parameter-content">
+                        <label for="voltage">Voltage (V)</label>
+                        <input type="number" id="voltage" class="parameter-input" min="0" step="0.1" placeholder="Enter voltage">
+                    </div>
+                </div>
+                
+                <div class="parameter-card">
+                    <div class="parameter-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <div class="parameter-content">
+                        <label for="current">Current (A)</label>
+                        <input type="number" id="current" class="parameter-input" min="0" step="0.1" placeholder="Enter current">
+                    </div>
+                </div>
+                
+                <div class="parameter-card">
+                    <div class="parameter-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <div class="parameter-content">
+                        <label for="weldingSpeed">Welding Speed (m/min)</label>
+                        <input type="number" id="weldingSpeed" class="parameter-input" min="0" step="0.1" placeholder="Enter speed">
+                    </div>
+                </div>
+                
+                <div class="parameter-card">
+                    <div class="parameter-icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <div class="parameter-content">
+                        <label for="weldLength">Weld Length (m)</label>
+                        <input type="number" id="weldLength" class="parameter-input" min="0" step="0.1" placeholder="Enter length">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 5: Cost Parameters -->
+        <section class="content-section" id="step-5">
+            <div class="section-header">
+                <h2><i class="fas fa-dollar-sign"></i> Cost Parameters</h2>
+                <p>Define the economic factors for cost calculation</p>
+            </div>
+            
+            <div class="cost-parameters">
+                <div class="cost-card">
+                    <div class="cost-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="cost-content">
+                        <label for="materialCostPerKg">Material Cost ($/kg)</label>
+                        <input type="number" id="materialCostPerKg" class="cost-input" min="0" step="0.01" placeholder="Enter material cost">
+                    </div>
+                </div>
+                
+                <div class="cost-card">
+                    <div class="cost-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="cost-content">
+                        <label for="energyRate">Energy Rate ($/kWh)</label>
+                        <input type="number" id="energyRate" class="cost-input" min="0" step="0.01" placeholder="Enter energy rate">
+                    </div>
+                </div>
+                
+                <div class="cost-card">
+                    <div class="cost-icon">
+                        <i class="fas fa-user-clock"></i>
+                    </div>
+                    <div class="cost-content">
+                        <label for="laborRate">Labor Rate ($/hour)</label>
+                        <input type="number" id="laborRate" class="cost-input" min="0" step="0.01" placeholder="Enter labor rate">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 6: Results -->
+        <section class="content-section" id="step-6">
+            <div class="section-header">
+                <h2><i class="fas fa-chart-line"></i> Analysis Results</h2>
+                <p>Comprehensive cost breakdown and technical analysis</p>
+            </div>
+            
+            <div class="results-container">
+                <div class="results-summary">
+                    <div class="summary-card total-cost">
+                        <div class="summary-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="summary-content">
+                            <h3>Total Cost</h3>
+                            <div class="cost-display" id="totalCost">$0.00</div>
+                            <p class="cost-breakdown">Material + Energy + Labor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cost-breakdown-grid">
+                    <div class="cost-card material-cost">
+                        <div class="cost-header">
+                            <i class="fas fa-cube"></i>
+                            <h3>Material Cost</h3>
+                        </div>
+                        <div class="cost-amount" id="materialCost">$0.00</div>
+                        <div class="cost-details" id="materialDetail">Material consumption: 0 kg</div>
+                    </div>
+
+                    <div class="cost-card energy-cost">
+                        <div class="cost-header">
+                            <i class="fas fa-bolt"></i>
+                            <h3>Energy Cost</h3>
+                        </div>
+                        <div class="cost-amount" id="energyCost">$0.00</div>
+                        <div class="cost-details" id="energyDetail">Heat input: 0 kJ/m</div>
+                    </div>
+
+                    <div class="cost-card labor-cost">
+                        <div class="cost-header">
+                            <i class="fas fa-user-clock"></i>
+                            <h3>Labor Cost</h3>
+                        </div>
+                        <div class="cost-amount" id="laborCost">$0.00</div>
+                        <div class="cost-details" id="laborDetail">Welding time: 0 hours</div>
+                    </div>
+                </div>
+
+                <div class="technical-analysis">
+                    <h3>Technical Analysis</h3>
+                    <div class="analysis-grid">
+                        <div class="analysis-item">
+                            <span class="analysis-label">Heat Input</span>
+                            <span class="analysis-value" id="heatInputValue">0 kJ/m</span>
+                        </div>
+                        <div class="analysis-item">
+                            <span class="analysis-label">Material Consumption</span>
+                            <span class="analysis-value" id="materialConsumptionValue">0 kg</span>
+                        </div>
+                        <div class="analysis-item">
+                            <span class="analysis-label">Welding Time</span>
+                            <span class="analysis-value" id="weldingTimeValue">0 hours</span>
+                        </div>
+                        <div class="analysis-item">
+                            <span class="analysis-label">Efficiency Factor</span>
+                            <span class="analysis-value" id="efficiencyFactorValue">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="action-btn export-btn" onclick="exportResults()">
+                        <i class="fas fa-download"></i>
+                        <span>Export Results</span>
+                    </button>
+                    <button class="action-btn reset-btn" onclick="resetCalculator()">
+                        <i class="fas fa-redo"></i>
+                        <span>New Calculation</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation Buttons -->
+    <div class="navigation-container">
+        <button class="nav-btn prev-btn" onclick="prevStep()">
+            <i class="fas fa-arrow-left"></i>
+            <span>Previous</span>
+        </button>
+        <button class="nav-btn next-btn" onclick="nextStep()">
+            <i class="fas fa-arrow-right"></i>
+            <span>Next</span>
+        </button>
+        <button class="nav-btn calculate-btn" onclick="calculateWeldingCost()">
+            <i class="fas fa-calculator"></i>
+            <span>Calculate Results</span>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-fire"></i>
+                    <span>ADOR Welding</span>
+                </div>
+                <p class="footer-text">Professional welding solutions and cost analysis tools</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">About Us</a>
+                <a href="#" class="footer-link">Services</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
